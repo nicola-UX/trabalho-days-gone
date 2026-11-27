@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="96" fill="#14160f" stroke="#c4571a" stroke-width="6"/>
+  <circle cx="58" cy="124" r="26" fill="none" stroke="#e7e1d3" stroke-width="7"/>
+  <circle cx="148" cy="124" r="26" fill="none" stroke="#e7e1d3" stroke-width="7"/>
+  <path d="M58 124 L88 84 L118 84 L148 124 M88 84 L74 66 L58 66 M112 84 L124 70 L146 70" fill="none" stroke="#e8a13a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M96 124 L118 84" stroke="#e8a13a" stroke-width="7" stroke-linecap="round"/>
+  <text x="100" y="172" text-anchor="middle" font-family="Impact,Arial Narrow,sans-serif" font-size="22" fill="#e7e1d3" letter-spacing="3">DAYS GONE</text>
+</svg>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title><%= tituloPagina %> | Days Gone</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/estilo.css">
+    </head>
+    <body class="interno">
+
+        <header class="topo">
+            <img id="icone" src="Imagens/IconeDaysGone.svg" alt="Days Gone"/>
+            <h1><%= subtitulo %></h1>
+        </header>
+
+        <nav class="menu">
+            <a href="index.html">Início</a>
+            <a href="Quiz.jsp">Fazer Quiz</a>
+            <a href="Listar.jsp">Listar</a>
+            <a href="RelatorioResumo.jsp">Relatório</a>
+        </nav>
+
+        <main class="pagina">

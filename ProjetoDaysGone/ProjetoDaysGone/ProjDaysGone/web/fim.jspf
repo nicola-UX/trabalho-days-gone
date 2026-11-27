@@ -1,0 +1,8 @@
+        </main>
+
+        <footer class="rodape">
+            <p>&copy;2026 Projeto JavaWeb &ndash; Days Gone. Marca e imagens pertencem à Sony Interactive Entertainment e à Bend Studio (uso educacional).</p>
+        </footer>
+        <script src="js/efeitos.js"></script>
+    </body>
+</html>

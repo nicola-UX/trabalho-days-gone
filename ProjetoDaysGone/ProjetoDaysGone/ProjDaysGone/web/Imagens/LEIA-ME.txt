@@ -1,0 +1,11 @@
+Coloque nesta pasta as fotos do site (sem elas aparece um quadro escuro com o nome):
+
+capa.jpg       - imagem de fundo do banner da página inicial
+mundo.jpg      - paisagem do jogo (Sobre o jogo)
+deacon.jpg     - Deacon St. John
+boozer.jpg     - Boozer
+sarah.jpg      - Sarah Whitaker
+moto.jpg       - a moto de Deacon
+freakers.jpg   - os Freakers
+
+Dica: use imagens e capturas de tela oficiais (site/kit de imprensa do PlayStation) e cite a fonte no vídeo.
